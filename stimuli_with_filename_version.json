@@ -1,0 +1,164 @@
+[
+  {
+    "context": "entertainment",
+    "topic": "fashion",
+    "source": "human",
+    "filename": "entertainment-fashion-human-1",
+    "version": "1",
+    "url": "https://utah.pdx1.qualtrics.com/ControlPanel/File.php?F=F_TtFsctSynijEO2k",
+    "thumbnail": "https://utah.pdx1.qualtrics.com/ControlPanel/Graphic.php?IM=IM_SijSHSkFgGTmswf"
+  },
+  {
+    "context": "entertainment",
+    "topic": "fashion",
+    "source": "ai",
+    "filename": "entertainment-fashion-ai-1",
+    "version": "1",
+    "url": "https://utah.pdx1.qualtrics.com/ControlPanel/File.php?F=F_Ah9D93ontsDGS1c",
+    "thumbnail": "https://utah.pdx1.qualtrics.com/ControlPanel/Graphic.php?IM=IM_XtrLQa79agHBVPp"
+  },
+  {
+    "context": "entertainment",
+    "topic": "cook",
+    "source": "ai",
+    "filename": "entertainment-cook-ai-1",
+    "version": "1",
+    "url": "https://utah.pdx1.qualtrics.com/ControlPanel/File.php?F=F_M1Q6BlH1YSLYzeG",
+    "thumbnail": "https://utah.pdx1.qualtrics.com/ControlPanel/Graphic.php?IM=IM_6Mtmyrcv2Bw3vGM"
+  },
+  {
+    "context": "entertainment",
+    "topic": "nature",
+    "source": "ai",
+    "filename": "entertainment-nature-ai-1",
+    "version": "1",
+    "url": "https://utah.pdx1.qualtrics.com/ControlPanel/File.php?F=F_iPhcOvg9D7u2XQy",
+    "thumbnail": "https://utah.pdx1.qualtrics.com/ControlPanel/Graphic.php?IM=IM_66dkV19vVqSGdgT"
+  },
+  {
+    "context": "entertainment",
+    "topic": "cook",
+    "source": "human",
+    "filename": "entertainment-cook-human-1",
+    "version": "1",
+    "url": "https://utah.pdx1.qualtrics.com/ControlPanel/File.php?F=F_nyXTEuVwEiJwqyA",
+    "thumbnail": "https://utah.pdx1.qualtrics.com/ControlPanel/Graphic.php?IM=IM_azY7mnSmBJeKXkR"
+  },
+  {
+    "context": "entertainment",
+    "topic": "nature",
+    "source": "human",
+    "filename": "entertainment-nature-human-1",
+    "version": "1",
+    "url": "https://utah.pdx1.qualtrics.com/ControlPanel/File.php?F=F_2oJeHvcezLkpTPI",
+    "thumbnail": "https://utah.pdx1.qualtrics.com/ControlPanel/Graphic.php?IM=IM_gufJxnCj2PbIXNj"
+  },
+  {
+    "context": "environment",
+    "topic": "deforest",
+    "source": "human",
+    "filename": "environment-deforest-human-1",
+    "version": "1",
+    "url": "https://utah.pdx1.qualtrics.com/ControlPanel/File.php?F=F_hO8sDgsID9UoiJ6",
+    "thumbnail": "https://utah.pdx1.qualtrics.com/ControlPanel/Graphic.php?IM=IM_RkMcvFBP1EQ6Jko"
+  },
+  {
+    "context": "environment",
+    "topic": "deforest",
+    "source": "ai",
+    "filename": "environment-deforest-ai-1",
+    "version": "1",
+    "url": "https://utah.pdx1.qualtrics.com/ControlPanel/File.php?F=F_kfQHlfpWy2j4jjG",
+    "thumbnail": "https://utah.pdx1.qualtrics.com/ControlPanel/Graphic.php?IM=IM_kOYoKtfguGVrSre"
+  },
+  {
+    "context": "environment",
+    "topic": "plastic",
+    "source": "human",
+    "filename": "environment-plastic-human-1",
+    "version": "1",
+    "url": "https://utah.pdx1.qualtrics.com/ControlPanel/File.php?F=F_8K1H6WjiL5I5LCq",
+    "thumbnail": "https://utah.pdx1.qualtrics.com/ControlPanel/Graphic.php?IM=IM_HZN8kv1QrlzoLcf"
+  },
+  {
+    "context": "environment",
+    "topic": "flood",
+    "source": "ai",
+    "filename": "environment-flood-ai-1",
+    "version": "1",
+    "url": "https://utah.pdx1.qualtrics.com/ControlPanel/File.php?F=F_C7JD4nOyp8b9X46",
+    "thumbnail": "https://utah.pdx1.qualtrics.com/ControlPanel/Graphic.php?IM=IM_EiMqqJ64aX1mPt1"
+  },
+  {
+    "context": "environment",
+    "topic": "plastic",
+    "source": "ai",
+    "filename": "environment-plastic-ai-1",
+    "version": "1",
+    "url": "https://utah.pdx1.qualtrics.com/ControlPanel/File.php?F=F_fwQMIJ8jwiFvxcH",
+    "thumbnail": "https://utah.pdx1.qualtrics.com/ControlPanel/Graphic.php?IM=IM_myjc5nciQzt6Mqs"
+  },
+  {
+    "context": "environment",
+    "topic": "flood",
+    "source": "human",
+    "filename": "environment-flood-human-1",
+    "version": "1",
+    "url": "https://utah.pdx1.qualtrics.com/ControlPanel/File.php?F=F_vycZv5Shkw9AdT0",
+    "thumbnail": "https://utah.pdx1.qualtrics.com/ControlPanel/Graphic.php?IM=IM_FBdf9yXIM8Fwclb"
+  },
+  {
+    "context": "health",
+    "topic": "veg",
+    "source": "ai",
+    "filename": "health-veg-ai-1",
+    "version": "1",
+    "url": "https://utah.pdx1.qualtrics.com/ControlPanel/File.php?F=F_u0cbKDBJph6a9jm",
+    "thumbnail": "https://utah.pdx1.qualtrics.com/ControlPanel/Graphic.php?IM=IM_R3v0vI1jYwP5iJk"
+  },
+  {
+    "context": "health",
+    "topic": "sugar",
+    "source": "ai",
+    "filename": "health-sugar-ai-1",
+    "version": "1",
+    "url": "https://utah.pdx1.qualtrics.com/ControlPanel/File.php?F=F_eQmjIVsCqe0huHm",
+    "thumbnail": "https://utah.pdx1.qualtrics.com/ControlPanel/Graphic.php?IM=IM_7xiZUOmC4DprCre"
+  },
+  {
+    "context": "health",
+    "topic": "sugar",
+    "source": "human",
+    "filename": "health-sugar-human-1",
+    "version": "1",
+    "url": "https://utah.pdx1.qualtrics.com/ControlPanel/File.php?F=F_RXlMG9wrrgwobcP",
+    "thumbnail": "https://utah.pdx1.qualtrics.com/ControlPanel/Graphic.php?IM=IM_LUEMxtn7fhLIsuf"
+  },
+  {
+    "context": "health",
+    "topic": "upf",
+    "source": "human",
+    "filename": "health-upf-human-1",
+    "version": "1",
+    "url": "https://utah.pdx1.qualtrics.com/ControlPanel/File.php?F=F_CcMdaA5WZ4GFOZt",
+    "thumbnail": "https://utah.pdx1.qualtrics.com/ControlPanel/Graphic.php?IM=IM_P6Kf1XyEslSE3GF"
+  },
+  {
+    "context": "health",
+    "topic": "upf",
+    "source": "ai",
+    "filename": "health-upf-ai-1",
+    "version": "1",
+    "url": "https://utah.pdx1.qualtrics.com/ControlPanel/File.php?F=F_gCf89OrKGRnKaeB",
+    "thumbnail": "https://utah.pdx1.qualtrics.com/ControlPanel/Graphic.php?IM=IM_vnF2QMih4kFkkPM"
+  },
+  {
+    "context": "health",
+    "topic": "veg",
+    "source": "human",
+    "filename": "health-veg-human-1",
+    "version": "1",
+    "url": "https://utah.pdx1.qualtrics.com/ControlPanel/File.php?F=F_Y545gg0p8pRDTgL",
+    "thumbnail": "https://utah.pdx1.qualtrics.com/ControlPanel/Graphic.php?IM=IM_8NKQqZMwMAadhjS"
+  }
+]
